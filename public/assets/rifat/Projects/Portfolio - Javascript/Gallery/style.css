@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    position: relative;
+    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.container .card{
+    position: relative;
+    margin: 100px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.container .card:nth-child(odd){
+    flex-direction: row;
+}
+.container .card:nth-child(even){
+    flex-direction: row-reverse;
+    text-align: right;
+}
+.container .card .imgBx{
+    position: relative;
+    left: 25px;
+    width: 500px;
+    height: 400px;
+    z-index: 1;
+}
+.container .card:nth-child(even) .imgBx{
+    left: -25px;
+}
+.container .card .contentBx:before{
+    content: '';
+    position: absolute;
+    top: -50px;
+    bottom: -50px;
+    left: 0;
+    right: 0;
+    background: #04042b;
+    z-index: -1;
+}
+.container .card .imgBx img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container .card .contentBx{
+    position: relative;
+    right: 25;
+    width: 500px;
+    height: 400px;
+    background: #04042b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 60px 20px 100px;
+}
+.container .card:nth-child(even) .contentBx{
+    right: -25px;
+    padding: 20px 100px 20px 60px;
+}
+.container .card .contentBx h1{
+    font-size: 30px;
+    color: #6fe7e1;
+}
+.container .card .contentBx p{
+    margin-top: 10px;
+    color: #10b618;
+}
+.card-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+}
+
+.card-button:hover {
+    background-color: #0056b3;
+}
+.wrapper{
+    position: relative;
+    padding: 3px;
+    text-align: center;
+    border-radius: 15px;
+    background: linear-gradient(180deg, #11fa09, #23f5ea);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.button{
+    padding: 15px 25px;
+    border-radius: 15px;
+    font-size: 24px;
+    border: none;
+    background-color: #111111;
+    color: #fff;
+    box-shadow: 4px 4px 7px #0f0f0fb4;
+}
+.wrapper::before{
+    content: '';
+    position: absolute;
+    inset: 10px;
+    margin: auto;
+    color: #fff;
+    border-radius: 15px;
+    filter: blur(0);
+    transition: filter 0.3s ease;
+}
+.wrapper:hover::before{
+    background: linear-gradient(180deg, #11fa09, #23f5ea);
+    filter: blur(42px);
+}
+.wrapper::before{
+    filter: blur(12px);
+}
+@media (max-width: 1000px){
+    .container .card{
+        flex-direction: column;
+        max-width: 350px;
+        margin: 25px 25px;
+    }   
+    .container .card .imgBx{
+        width: 100%;
+        height: 250px;
+        left: 0;
+    }
+    .container .card .contentBx{
+        width: 100%;
+        height: auto;
+        right: 0;
+        padding: 30px;
+        text-align: center;
+    }
+    .container .card .contentBx:before{
+        top: 0;
+        bottom: 0;
+    }
+    .container .card:nth-child(even) .imgBx{
+        left: 0px;
+    }
+    .container .card:nth-child(even) .contentBx{
+        right: 0;
+        padding: 30px;
+    }
+}

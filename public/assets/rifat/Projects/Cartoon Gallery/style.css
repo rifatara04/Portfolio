@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background: powderblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gallery{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.img-box{
+    width: 100px;
+    height: 500px;
+    margin: 10px;
+    border-radius: 50px;
+    background: url(tom.jpeg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.img-box:nth-child(2){
+    background: url(jerry.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.img-box:nth-child(3){
+    background: url(mickey\ mouse.webp);
+    background-size: cover;
+    background-position: center;
+}
+.img-box:nth-child(4){
+    background: url(donald\ duck.webp);
+    background-size: cover;
+    background-position: center;
+}
+.img-box h3{
+    color: blue;
+    position: absolute;
+    bottom: 0;
+    left: 30px;
+    opacity: 0;
+    transition: bottom 0.05s, opacity 0.05s;
+}
+.img-box:hover{
+    width: 300px;
+    cursor: pointer;
+}
+.img-box:hover h3{
+    opacity: 1;
+    bottom: 25px;
+}

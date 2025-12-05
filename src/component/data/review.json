@@ -1,0 +1,27 @@
+[
+    {
+      "id": 1,
+      "imageSrc": "rifat/Review/Mr. X.jpg",
+      "name": "Mr. X",
+      "description": "Delivers high-quality, responsive websites that exceed expectations, demonstrating both technical expertise and creativity.",
+      "review": "https://forms.gle/NJrjNqeLQHKhg8qn7",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "imageSrc": "rifat/Review/Mr. Y.avif",
+      "name": "Mr. Y",
+      "description": "An exceptional web developer with a keen eye for detail and a strong grasp of front-end technologies.",
+      "review": "https://forms.gle/NJrjNqeLQHKhg8qn7",
+      "rating": 4
+    },
+    {
+      "id": 3,
+      "imageSrc": "rifat/Review/Mr. Z.avif",
+      "name": "Mr. Z",
+      "description": "Reliable, efficient, and always up-to-date with the latest web development trends and tools.",
+      "review": "https://forms.gle/NJrjNqeLQHKhg8qn7",
+      "rating": 5
+    }
+  ]
+  

@@ -1,0 +1,58 @@
+[
+    {
+        "key": 1,
+        "title": "Todo List",
+        "imageSrc": "rifat/Projects/Todo List/todo.png",
+        "description": "A To-Do list Using JS",
+        "project": "rifat/Projects/Todo List/Todo.html"
+    },
+    {
+        "key": 2,
+        "title": "Chatting App",
+        "imageSrc": "rifat/Projects/Chatting/chatting.png",
+        "description": "A Chatting App Using JS",
+        "project": "rifat/Projects/Chatting/chatting.html"
+    },
+    {
+        "key": 3,
+        "title": "Counter App",
+        "imageSrc": "rifat/Projects/Counter/counter.png",
+        "description": "Using JS To Create A Counter",
+        "project": "rifat/Projects/Counter/counter.html"
+    },
+    {
+        "key": 4,
+        "title": "Gallery App",
+        "imageSrc": "rifat/Projects/Gallery/Gallery.png",
+        "description": "An Image Gallery Using Flexbox",
+        "project": "rifat/Projects/Gallery/Gallery.html"
+    },
+    {
+        "key": 5,
+        "title": "Portfolio",
+        "imageSrc": "rifat/Projects/Portfolio - Javascript/Portfolio.png",
+        "description": "My 1st Portfolio Using JS",
+        "project": "rifat/Projects/Portfolio - Javascript/Portfolio.html"
+    },
+    {
+        "key": 6,
+        "title": "Registration Form",
+        "imageSrc": "rifat/Projects/Registration Form/Registration Form.png",
+        "description": "Registration Form Using html, css",
+        "project": "rifat/Projects/Registration Form/Registration Form.html"
+    },
+    {
+        "key": 7,
+        "title": "Cartoon Gallery",
+        "imageSrc": "rifat/Projects/Cartoon Gallery/Cartoon Gallery.png",
+        "description": "Cartoon Gallery Using Flexbox",
+        "project": "rifat/Projects/Cartoon Gallery/Cartoon Gallery.html"
+    },
+    {
+        "key": 7,
+        "title": "About Myself Card",
+        "imageSrc": "rifat/Projects/About Myself Card/About Myself Card.png",
+        "description": "About Myself Card Using Flexbox",
+        "project": "rifat/Projects/About Myself Card/About Myself Card.html"
+    }
+]

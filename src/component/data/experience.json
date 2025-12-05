@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "designation": "Human Resource Associate (HR)",
+        "company": "Astronomy Pathshala",
+        "year": "08 November,2024 - Ongoing",
+        "imageSrc": "rifat/Astronomy Pathshala.ico"
+    },
+    {
+        "id": 2,
+        "designation": "Human Resource Associate (HR) (Internship)",
+        "company": "Astronomy Pathshala",
+        "year": "08 November,2024 - 31 March 2025",
+        "imageSrc": "rifat/Astronomy Pathshala.ico"
+    }
+]
